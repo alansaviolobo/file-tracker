@@ -31,3 +31,12 @@ ios/
 .idea/
 .vscode/
 *.iml
+
+# Signing keys and store credentials: never commit
+*.jks
+*.keystore
+*.p8
+*.p12
+*.mobileprovision
+credentials.json
+credentials/
